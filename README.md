@@ -22,8 +22,8 @@
 ### Сборка
 
 ```bash
-git clone <your-repo-url>
-cd image_converter
+git clone https://github.com/ambll/ASCII_Image_Converter.git
+cd ASCII_Image_Converter
 make
 ```
 
@@ -60,13 +60,10 @@ image_converter/
 
 ### Скриншоты
 
-```markdown
-![Главный пример работы](images/SourseImage.jpg)
-```
+![Главный пример работы](images/SourceImage.jpg)
 
-```markdown
+
 ![ASCII output](images/ResultImage.png)
-```
 
 ---
 
@@ -92,8 +89,8 @@ The project can:
 ### Build
 
 ```bash
-git clone <your-repo-url>
-cd image_converter
+git clone https://github.com/ambll/ASCII_Image_Converter.git
+cd ASCII_Image_Converter
 make
 ```
 
@@ -130,10 +127,6 @@ image_converter/
 
 ### Screenshots
 
-```markdown
-![Working example](images/SourseImage.jpg)
-```
+![Working example](images/SourceImage.jpg)
 
-```markdown
 ![ASCII output](images/ResultImage.png)
-```
