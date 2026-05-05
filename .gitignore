@@ -1,0 +1,15 @@
+*.o
+*.out
+*.exe
+
+image_converter
+
+*.log
+
+build/
+dist/
+
+.vscode/
+.idea/
+
+.DS_Store
